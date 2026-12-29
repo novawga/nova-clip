@@ -28,6 +28,9 @@ installing one, so you only have to download it once.
 - Shows "Playing Nova Clip" as your Discord activity, with the game you're clipping (you can turn it off)
 - "Nova, clip that" voice command that learns your voice, runs offline, and
   ignores your speakers
+- Experimental: marks your kills on the timeline of VALORANT and Rainbow Six
+  Siege clips, so you can jump straight to them. It reads the saved clip and
+  never touches the game. Turn it on in Settings → Experimental.
 - 21 color themes, each with its own background picture if you want one
 
 ## Checking a download
