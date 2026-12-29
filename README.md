@@ -26,8 +26,14 @@ installing one, so you only have to download it once.
   too, so you can turn any of them off in a clip afterwards
 - Sends clips to your phone, and makes share links friends can watch in a browser
 - Shows "Playing Nova Clip" as your Discord activity, with the game you're clipping (you can turn it off)
-- "Nova, clip that" voice command that learns your voice, runs offline, and
-  ignores your speakers
+- Voice commands that run offline and ignore your speakers, each with its own
+  switch: "Nova, clip that" (it can learn your voice), "Nova, short clip",
+  "Nova, mute" / "unmute", "Nova, mute Discord", "Nova, screenshot" and "Nova,
+  what time is it"
+- Shortcuts for a clip, a short clip, a screenshot, and muting the game or Discord
+- If you turn it on: mutes the game while you're tabbed out, saves a clip by
+  itself after several kills in a row (VALORANT and Rainbow Six Siege) or when
+  you get loud, and keeps going for a few seconds after you clip
 - Experimental: marks your kills on the timeline of VALORANT and Rainbow Six
   Siege clips, so you can jump straight to them. It reads the saved clip and
   never touches the game. Turn it on in Settings → Experimental.
