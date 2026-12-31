@@ -30,6 +30,7 @@ installing one, so you only have to download it once.
   switch: "Nova, clip that" (it can learn your voice), "Nova, short clip",
   "Nova, mute" / "unmute", "Nova, mute Discord", "Nova, screenshot" and "Nova,
   what time is it"
+- "Nova, mute Discord" can press your deafen key, so Discord itself deafens you
 - Shortcuts for a clip, a short clip, a screenshot, and muting the game or Discord
 - If you turn it on: mutes the game while you're tabbed out, saves a clip by
   itself after several kills in a row (VALORANT and Rainbow Six Siege) or when
