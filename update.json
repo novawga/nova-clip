@@ -1,6 +1,6 @@
 {
-  "version": "1.20.0",
-  "exe": "https://raw.githubusercontent.com/novawga/nova-clip/c27ba8b95884ae0b8181d2617c7ef55701ffbfd4/NovaClip.exe",
-  "size": 36540928,
-  "sha256": "a392e6b22faca491ad66e6608ac98130cab0b83781de4e2007a58c51c8265179"
+  "version": "1.21.0",
+  "exe": "https://raw.githubusercontent.com/novawga/nova-clip/c42523d6c1d0e11617b736448fcf6503e2a2ca27/NovaClip.exe",
+  "size": 38254080,
+  "sha256": "aa6d18fdec5811eca90d75955e4c975eeefa688ca0f884ffe0b535d7fe653df2"
 }
