@@ -26,8 +26,8 @@ installing one, so you only have to download it once.
   too, so you can turn any of them off in a clip afterwards
 - Sends clips to your phone, and makes share links friends can watch in a browser
 - Shows "Playing Nova Clip" as your Discord activity, with the game you're clipping (you can turn it off)
-- Voice commands that understand fast and quiet talking, run offline and ignore
-  your speakers, each with its own switch: "Nova, clip that", "Nova, short clip",
+- Voice commands that run offline and ignore your speakers, each with its own
+  switch: "Nova, clip that" (it can learn your voice), "Nova, short clip",
   "Nova, mute" / "unmute", "Nova, mute Discord", "Nova, screenshot" and "Nova,
   what time is it"
 - "Nova, mute Discord" can press your deafen key, so Discord itself deafens you
@@ -53,12 +53,3 @@ Nova Clip includes FFmpeg 8.1.2 (the "essentials" build from
 GNU GPL v3. Its source code is available from
 [ffmpeg.org](https://ffmpeg.org/download.html) and
 [gyan.dev](https://www.gyan.dev/ffmpeg/builds/).
-
-## Speech recognition
-
-For the voice commands, Nova Clip downloads NVIDIA's
-[Parakeet TDT-CTC 110M](https://huggingface.co/nvidia/parakeet-tdt_ctc-110m)
-speech model ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)), in the
-form the [sherpa-onnx](https://github.com/k2-fsa/sherpa-onnx) project made of it,
-and [ONNX Runtime](https://github.com/microsoft/onnxruntime) (MIT License) to run
-it. That happens once, and everything you say stays on your PC.
