@@ -31,6 +31,10 @@ installing one, so you only have to download it once.
   "Nova, mute" / "unmute", "Nova, mute Discord", "Nova, screenshot" and "Nova,
   what time is it"
 - "Nova, mute Discord" can press your deafen key, so Discord itself deafens you
+- Two microphones if you like: one that's recorded in your clips, and another one
+  that listens for the voice commands, each with a live bar in Settings
+- Two voice engines: the usual one, and a new one that understands fast talking a
+  lot better (Settings → Voice → Voice engine)
 - Shortcuts for a clip, a short clip, a screenshot, and muting the game or Discord
 - If you turn it on: mutes the game while you're tabbed out, saves a clip by
   itself after several kills in a row (VALORANT and Rainbow Six Siege) or when
@@ -53,3 +57,17 @@ Nova Clip includes FFmpeg 8.1.2 (the "essentials" build from
 GNU GPL v3. Its source code is available from
 [ffmpeg.org](https://ffmpeg.org/download.html) and
 [gyan.dev](https://www.gyan.dev/ffmpeg/builds/).
+
+## Speech recognition
+
+The voice commands need a speech engine, which Nova Clip downloads once.
+Everything you say stays on your PC.
+
+- **Old** (the one that's used unless you change it): [Vosk](https://github.com/alphacep/vosk-api)
+  with its small English model (Apache License 2.0).
+- **New**: NVIDIA's
+  [Parakeet TDT-CTC 110M](https://huggingface.co/nvidia/parakeet-tdt_ctc-110m)
+  speech model ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)), in the
+  form the [sherpa-onnx](https://github.com/k2-fsa/sherpa-onnx) project made of it,
+  and [ONNX Runtime](https://github.com/microsoft/onnxruntime) (MIT License) to run
+  it.
