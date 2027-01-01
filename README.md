@@ -18,6 +18,12 @@ installing one, so you only have to download it once.
 - Records just your game (found automatically, including any game Windows' Game Bar knows, from the moment it opens): nothing when no game is running, and nothing while you're alt-tabbed out of it
 - Pick any app to record too (a browser, Discord, a game it misses), or record only the apps you pick
 - Clip length from 5 seconds to 30 minutes
+- Shows the last minutes as a tape along the bottom of the window, so you can see
+  where the fights were. Click it to save just the part after that
+- Your clips on one page, the newest one big: they play when you point at them,
+  sorted by game and month, with a search
+- A player with one timeline for the picture, your game, your mic, voice chat and
+  your kills, where you drag the ends to cut a part out
 - Clip quality: Light, Balanced or Sharpest, plus full control over resolution,
   frame rate, encoder and bitrate
 - Uses your graphics card's encoder (NVIDIA, AMD or Intel) so games keep their
@@ -49,6 +55,11 @@ installing one, so you only have to download it once.
 `NovaClip.exe.sha256` is the SHA-256 checksum of `NovaClip.exe`, and
 `update.json` tells Nova Clip which version is newest. Nova Clip checks the
 checksum automatically when it updates itself.
+
+## Font
+
+The window uses [Mona Sans](https://github.com/github/mona-sans) by GitHub, under
+the SIL Open Font License 1.1.
 
 ## FFmpeg
 
